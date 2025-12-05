@@ -1,0 +1,6 @@
+listener:
+npm run start -- --listen 5000 --name <name>
+
+connector
+npm run start -- --connect <listener's ip>:5000 --name <name>
+
